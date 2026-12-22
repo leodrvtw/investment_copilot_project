@@ -7,4 +7,12 @@ Utilizando o Notebook LM criei um copiloto de Benjamim Graham usando o livro "O 
 📽️ Videos<!-- VIDEOS -->
 
 O Investidor Inteligente Benjamin Graham Audiobook
-https://www.youtube.com/watch?v=fMo_xntieUo&t=2s
+https://www.youtube.com/watch?v=fMo_xntieUo
+
+
+A HISTÓRIA DE BENJAMIN GRAHAM - AUTOR DO LIVRO ''O INVESTIDOR INTELIGENTE'
+https://www.youtube.com/watch?v=9fZ3H1yHb_E
+
+
+8 LIÇÕES QUE EU APRENDI COM O BENJAMIN GRAHAM, O INVESTIDOR INTELIGENTE!
+https://www.youtube.com/watch?v=cWNqf1gifR8
