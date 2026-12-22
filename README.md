@@ -4,6 +4,6 @@ Utilizando o Notebook LM criei um copiloto de Benjamim Graham usando o livro "O 
 
 # fontes relevantes
 
-📽️<!-- VIDEOS -->
+📽️ Videos<!-- VIDEOS -->
 O Investidor Inteligente Benjamin Graham Audiobook
 https://www.youtube.com/watch?v=fMo_xntieUo&t=2s
